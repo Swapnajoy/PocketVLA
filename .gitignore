@@ -1,0 +1,16 @@
+# Local demonstrations, checkpoints, and tests
+/datasets/
+/output/
+/outputs/
+/tests/
+
+# Generated rollout preview
+/pocketvla_rollouts.gif
+
+# Python and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
